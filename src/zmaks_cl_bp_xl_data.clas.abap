@@ -1,0 +1,5 @@
+CLASS zmaks_cl_bp_xl_data DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zmaks_i_xl_user.
+ENDCLASS.
+
+CLASS zmaks_cl_bp_xl_data IMPLEMENTATION.
+ENDCLASS.
