@@ -58,8 +58,12 @@ annotate entity ZMAKS_C_XL_USER with
   /* File ID */
   // FileId;
 
+  @UI.lineItem: [{ position: 20, label: 'Last Changed At' }]
+  @UI.dataPoint: { qualifier: 'tqChgAt', title: 'Last Changed At' }
+  LastChangedAt;
+
   /* File Status */
-  @UI.lineItem: [{ position: 20, label: 'File Status' }]
+  @UI.lineItem: [{ position: 30, label: 'File Status' }]
   @UI.dataPoint: { qualifier: 'tqStatus', title: 'File Status' }
   FileStatus;
 
@@ -80,10 +84,4 @@ annotate entity ZMAKS_C_XL_USER with
   @UI.hidden: true
   LocalCreatedAt;
 
-  @UI.hidden: true
-  locallastchangeby;
-
-  /* Last Changed At */
-  @UI.dataPoint: { qualifier: 'tqChgAt', title: 'Last Changed At' }
-  locallastchangeat;
 }
